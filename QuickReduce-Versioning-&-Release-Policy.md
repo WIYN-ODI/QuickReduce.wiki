@@ -13,7 +13,7 @@ With the transition from the older subversion repository to github, we are intro
 
 Source code is managed in two major branches:
 * master, which will contain a tested version of the pipeline. The head of the master can be considered a release candidate that represents the cutting edge development until resources are available to make a formal release of QuickReduce into PPA (i.e., after finishing documentation, preparing user notification etc.)
-** formal releases: A formal versioned release will originate in a new branch named release_X.XX (version number), branching of master. Technical adjustments to the code will be propagated in that branch. Examples of such changes include references to catalog host names etc. 
+ * formal releases: A formal versioned release will originate in a new branch named release_X.XX (version number), branching of master. Technical adjustments to the code will be propagated in that branch. Examples of such changes include references to catalog host names etc. 
 * development, which is the baseline for any new feature development. New feature developments will branch of this development branch and will be merged back into development. After testing, the head of the development branch will be merged back into the master branch, 
 
  
