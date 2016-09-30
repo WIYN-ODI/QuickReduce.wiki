@@ -16,4 +16,7 @@ Source code is managed in two major branches:
  * formal releases: A formal versioned release will originate in a new branch named release_X.XX (version number), branching of master. Technical adjustments to the code will be propagated in that branch. Examples of such changes include references to catalog host names etc. 
 * development, which is the baseline for any new feature development. New feature developments will branch of this development branch and will be merged back into development. After testing, the head of the development branch will be merged back into the master branch, 
 
+# Deployment into PPA
+
+PPA by default shall run the head  of the agreed-upon and announced release branch.
  
