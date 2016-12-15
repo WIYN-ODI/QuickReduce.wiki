@@ -7,7 +7,8 @@ Latest deployed version is 2.2
   Note: This is a significant architectural change as the storage schema
   for long-lived calibration products (fringe map, pupil ghost) will be modified. 
   Infrastructure work at PPA will be required.  
-*  improve_nonlinearity. Change will only affect the creation of non-linearity corrections.
+*  improve_nonlinearity.  
+   Change will only affect the off-site creation of non-linearity corrections.
 
 ## Version 2.4 - April 2018
 TBD. 
