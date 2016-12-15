@@ -17,5 +17,5 @@ Candidates are:
 * improved WCS in the context of image stacking
 
 
-Unscheduled
+##Unscheduled
 * Photometric calibration to PanSTARRS catalog once it is released. 
