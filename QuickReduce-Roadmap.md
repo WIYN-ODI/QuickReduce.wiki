@@ -19,3 +19,4 @@ Candidates are:
 
 ##Unscheduled
 * Photometric calibration to PanSTARRS catalog once it is released. 
+* Improvement of pupil ghost subtraction from science image.
