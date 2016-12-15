@@ -1,0 +1,16 @@
+#QuickReduce Roadmap
+
+Latest deployed version is 2.2
+
+##Version 2.3 - Early February 2017
+* improve_mastercal.  
+  Note: This is a significant architectural change as the storage schema
+  for long-lived calibration produces (fringe map, pupil ghost) will be modified. 
+  Infrastructure work at PPA will be required.  
+*  improve_nonlinearity. Change will only affect the creation of non-linearity corrections.
+
+## Version 2.4 - April 2018
+TBD. 
+Candidates are:
+* photomertic flat field correction.
+* improved WCS in the context of image stacking
