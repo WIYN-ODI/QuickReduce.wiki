@@ -15,3 +15,7 @@ TBD.
 Candidates are:
 * photomertic flat field correction.
 * improved WCS in the context of image stacking
+
+
+Unscheduled
+* Photometric calibration to PanSTARRS catalog once it is released. 
