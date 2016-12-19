@@ -14,10 +14,10 @@ Latest deployed version is 2.2
 ## Version 2.4 - April 2018
 TBD. 
 Candidates are:
-* photometric flat field correction.
+* photometric flat field correction. branch photcal
 * improved WCS in the context of image stacking
 
 
 ##Unscheduled
-* Photometric calibration to PanSTARRS catalog once it is released. 
+* Photometric calibration to PanSTARRS catalog once it is released. branch improve_panstarrsphot
 * Improvement of pupil ghost subtraction from science image.
