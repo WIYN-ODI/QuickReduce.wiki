@@ -23,10 +23,10 @@ This roadmap is an approximation and is subject to change as the needs of the OD
 
 ## Version 2.5 - TBD
 Candidates are:
-* photometric flat field correction. branch photcal
-* improved WCS in the context of image stacking
-
+* photcal  
+  photometric flat field correction. 
+* [not started]  
+  improved WCS in the context of image stacking
 
 ##Unscheduled
-
 * Improvement of pupil ghost subtraction from science image.
