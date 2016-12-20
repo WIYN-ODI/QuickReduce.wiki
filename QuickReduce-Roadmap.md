@@ -10,6 +10,7 @@ Latest deployed version is 2.2
    not affect the outcome of quick reduce.
 * improve_nonlinearity.  
   Change will only affect the off-site creation of non-linearity corrections.
+* no dedicated branch: fix pupil ghost in fringe template, bug #6 
 
 ##Version 2.4 - late March 2017?
 * improve_pannstarsphot  
