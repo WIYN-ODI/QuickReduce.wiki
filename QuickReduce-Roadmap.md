@@ -13,7 +13,7 @@ This roadmap is an approximation and is subject to change as the needs of the OD
   Infrastructure work at PPA will be required.  However, this change will (should) 
    not affect the outcome of quick reduce.
 * improve_nonlinearity.  
-  Change will only affect the off-site creation of non-linearity corrections.
+  Change will only affect the off-site creation of non-linearity corrections, a WIYN-curated calibration product. Adds correction for illumination instabilities during the data acquisition process. 
 * no dedicated branch:  
   fix pupil ghost in fringe template, bug #6 
 
