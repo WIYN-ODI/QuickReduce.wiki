@@ -4,7 +4,7 @@ Latest deployed version is 2.2
 
 The milestone projections below describe the development branch to be included into the next release as well as a short description of the anticipated function. Newly discovered bugs will be attempted to be fixed outside the scope of this roadmap. 
 
-This roadmap is an approximation and is subject to change as the needs of the ODI community demands. 
+This roadmap is an approximation and is subject to change as the needs of the ODI community demand. 
 
 ##Version 2.3 - Early February 2017
 * improve_mastercal.  
