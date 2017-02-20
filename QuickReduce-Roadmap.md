@@ -14,12 +14,14 @@ This roadmap is an approximation and is subject to change as the needs of the OD
    not affect the outcome of quick reduce.
 * improve_nonlinearity.  
   Change will only affect the off-site creation of non-linearity corrections, a WIYN-curated calibration product. Adds correction for illumination instabilities during the data acquisition process. 
-* no dedicated branch:  
-  fix pupil ghost in fringe template, bug #6 
+
 
 ##Version 2.4 - late March 2017?
 * improve_pannstarsphot  
   Photometric calibration to use PanSTARRS catalog as reference in g'r'i'z' filters where available (u' band is not included in panstarrs). After that, fall back to SDSS, USNO.
+
+* no dedicated branch:  
+  fix pupil ghost in fringe template, bug #6 
 
 ## Version 2.5 - TBD
 Candidates are:
