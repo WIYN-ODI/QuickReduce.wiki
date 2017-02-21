@@ -6,16 +6,6 @@ The milestone projections below describe the development branch to be included i
 
 This roadmap is an approximation and is subject to change as the needs of the ODI community demand. 
 
-##Version 2.3 - Early February 2017
-* improve_mastercal.  
-  Note: This is a significant architectural change as the storage schema
-  for long-lived calibration products (fringe map, pupil ghost) will be modified. 
-  Infrastructure work at PPA will be required.  However, this change will (should) 
-   not affect the outcome of quick reduce.
-* improve_nonlinearity.  
-  Change will only affect the off-site creation of non-linearity corrections, a WIYN-curated calibration product. Adds correction for illumination instabilities during the data acquisition process. 
-
-
 ##Version 2.4 - late March 2017?
 * improve_pannstarsphot  
   Photometric calibration to use PanSTARRS catalog as reference in g'r'i'z' filters where available (u' band is not included in panstarrs). After that, fall back to SDSS, USNO.
@@ -32,3 +22,15 @@ Candidates are:
 
 ##Unscheduled
 * Improvement of pupil ghost subtraction from science image.
+
+
+# Previous items
+
+##Version 2.3 - Early February 2017
+* improve_mastercal.  
+  Note: This is a significant architectural change as the storage schema
+  for long-lived calibration products (fringe map, pupil ghost) will be modified. 
+  Infrastructure work at PPA will be required.  However, this change will (should) 
+   not affect the outcome of quick reduce.
+* improve_nonlinearity.  
+  Change will only affect the off-site creation of non-linearity corrections, a WIYN-curated calibration product. Adds correction for illumination instabilities during the data acquisition process. 
