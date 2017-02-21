@@ -24,7 +24,7 @@ Candidates are:
 * Improvement of pupil ghost subtraction from science image.
 
 
-# Previous items
+# Completed milestones
 
 ##Version 2.3 - Early February 2017
 * improve_mastercal.  
