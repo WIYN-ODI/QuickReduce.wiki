@@ -21,10 +21,11 @@ Candidates are:
 
 
 ##Unscheduled - pending problem description  
-* improvement to calibration & stacking procedures
- * improved WCS in the context of image stacking
- * integration of best practices of illumination / photometric flat field corrections
 
+* improvement to calibration & stacking procedures
+ * improved WCS matching in the context of image stacking
+ * integration of best practices for illumination / photometric flat field corrections
+ * psf matching in the context of stacking
 
 # Completed milestones
 
