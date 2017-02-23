@@ -24,6 +24,7 @@ Candidates are:
 
 * improvement to calibration & stacking procedures
  * improved WCS matching in the context of image stacking
+ * relative photometric matching
  * integration of best practices for illumination / photometric flat field corrections
  * psf matching in the context of stacking
  * object catalog generation from stacked images
