@@ -9,12 +9,12 @@ This roadmap is an approximation and is subject to change as the needs of the OD
 ##Version 2.4 - late March 2017?
 * improve_pannstarsphot  
   Photometric calibration to use PanSTARRS catalog as reference in g'r'i'z' filters where available (u' band is not included in panstarrs). After that, fall back to SDSS, USNO.
- 
+ * Reprocess all 5x6 ODI data upon deployment.  
 
 ## Version 2.5 - TBD
 Candidates are:
 * photcal  
-  photometric flat field correction. 
+  photometric flat field correction as an after the fact correction (act on image / catalog). 
 * pupil ghost
  * Improvement of pupil ghost subtraction from science image.
  * Fix pupil ghost in fringe template, bug #6 
