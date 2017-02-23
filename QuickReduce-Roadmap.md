@@ -9,19 +9,21 @@ This roadmap is an approximation and is subject to change as the needs of the OD
 ##Version 2.4 - late March 2017?
 * improve_pannstarsphot  
   Photometric calibration to use PanSTARRS catalog as reference in g'r'i'z' filters where available (u' band is not included in panstarrs). After that, fall back to SDSS, USNO.
-
-* no dedicated branch:  
-  fix pupil ghost in fringe template, bug #6 
+ 
 
 ## Version 2.5 - TBD
 Candidates are:
 * photcal  
   photometric flat field correction. 
-* [not started]  
-  improved WCS in the context of image stacking
+* pupil ghost
+ * Improvement of pupil ghost subtraction from science image.
+ * Fix pupil ghost in fringe template, bug #6 
 
-##Unscheduled
-* Improvement of pupil ghost subtraction from science image.
+
+##Unscheduled - pending problem description  
+* improvement to calibration & stacking procedures
+ * improved WCS in the context of image stacking
+ * integration of best practices of illumination / photometric flat field corrections
 
 
 # Completed milestones
