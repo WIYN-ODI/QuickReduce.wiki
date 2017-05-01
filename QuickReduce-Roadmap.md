@@ -11,14 +11,23 @@ This roadmap is an approximation and is subject to change as the needs of the OD
   Photometric calibration to use PanSTARRS catalog as reference in g'r'i'z' filters where available (u' band is not included in panstarrs). After that, fall back to SDSS, USNO.
  * Reprocess all 5x6 ODI data upon deployment.  
 
-## Version 2.5 - TBD
-Candidates are:
-* photcal  
-  photometric flat field correction as an after the fact correction (act on image / catalog). 
+## Version 2.5
 * pupil ghost
- * Improvement of pupil ghost subtraction from science image.
+ * Implement default pupil ghost subtraction from science image.
+ * Applicable to all three filter layers, at minimum 1 and 2
  * Fix pupil ghost in fringe template, bug #6 
 
+## Version 2.6
+
+* Implementation of illumination correction in QR
+  * Across-run template creation
+  * Management of illumination correction files in PPA
+  * Establish best operational practices.
+
+## Version 2.x
+
+* photcal  
+  photometric flat field correction as an after the fact correction (act on image / catalog). 
 
 ## Unscheduled - pending problem description  
 
