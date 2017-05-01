@@ -13,9 +13,9 @@ This roadmap is an approximation and is subject to change as the needs of the OD
 
 ## Version 2.5
 * pupil ghost
- * Implement default pupil ghost subtraction from science image.
- * Applicable to all three filter layers, at minimum 1 and 2
- * Fix pupil ghost in fringe template, bug #6 
+  * Implement default pupil ghost subtraction from science image.
+  * Applicable to all three filter layers, at minimum 1 and 2
+  * Fix pupil ghost in fringe template, bug #6 
 
 ## Version 2.6
 
