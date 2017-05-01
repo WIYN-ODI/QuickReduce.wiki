@@ -36,7 +36,7 @@ This roadmap is an approximation and is subject to change as the needs of the OD
  * relative photometric matching
  * integration of best practices for illumination / photometric flat field corrections
  * psf matching in the context of stacking
- * object catalog generation from stacked images
+ * object catalog generation from stacked images and match with external catalogs, e.g., PanSTARRS
 
 # Completed milestones
 
