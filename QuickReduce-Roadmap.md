@@ -12,11 +12,11 @@ This roadmap is an approximation and is subject to change as the needs of the OD
  * Reprocess all 5x6 ODI data upon deployment.  
 
 ## Version 2.5
-* Improvement to work on pupil ghost
+* Improvement to pupil ghost removal
   * Implement default pupil ghost subtraction from science image. This is a critical step towards 
     implementing illumination correction downstream.
   * This is applicable to all three filter layers, at minimum 1 and 2.
-  * Pupil ghost template generation is now viable in all layers thanks to the narrow shutter slit mode.
+    * Pupil ghost template generation is now viable in all layers thanks to the narrow shutter slit mode.
   * Fix pupil ghost in fringe template, bug #6 
 
 ## Version 2.6
@@ -37,12 +37,12 @@ This roadmap is an approximation and is subject to change as the needs of the OD
 * Object catalog generation from stacked images
   * match with external catalogs, e.g., PanSTARRS, as a tool to reduce time to publication.
 
-## Unscheduled - pending detailed best practice development for default ODI stacks 
+## Unscheduled - pending detailed best practice development for default ODI stacks
 
 * improvement to calibration & stacking procedures
   * improved WCS matching / recalculation in the context of image stacking
   * relative, internal photometric matching
-  * improved background subtraction
+  * improved handling of background subtraction
   * integration of best practices for illumination / photometric flat field corrections
   * psf matching in the context of stacking
   * improve meta-information for stacks
